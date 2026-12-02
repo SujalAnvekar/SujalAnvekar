@@ -166,6 +166,32 @@ A frontend project created to practice web development and interactive user inte
 
 ---
 
+### 🏠 5. NYC Airbnb Room Type Classification
+
+**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · FastAPI · Pydantic · Joblib · HTML · CSS · JavaScript · Render
+
+An end-to-end Machine Learning web application that predicts Airbnb listing room types in New York City based on property characteristics, pricing, location, reviews, and availability.
+
+**Key Features**
+
+* 🧹 Performed data preprocessing and exploratory data analysis using Pandas and NumPy.
+* 🤖 Developed a Machine Learning classification model using Scikit-learn.
+* 📊 Evaluated model performance using classification metrics.
+* 💾 Serialized the trained model using Joblib for deployment.
+* ⚡ Built REST API endpoints using FastAPI.
+* 🔍 Implemented input validation using Pydantic.
+* 🖥️ Developed an interactive frontend using HTML, CSS, and JavaScript.
+* 📈 Displayed predicted room types along with class prediction probabilities.
+* 🚀 Deployed the frontend and backend using Render.
+
+**Project Goal:** Build an end-to-end Machine Learning application that transforms Airbnb listing data into room type predictions through an interactive web interface.
+
+**Live Application:** [Backend API](https://room-type-classification-model-2.onrender.com) · [API Documentation](https://room-type-classification-model-2.onrender.com/docs)
+
+**GitHub Repository:** [Room-Type-Classification-Model](https://github.com/SujalAnvekar/Room-Type-Classification-Model)
+
+---
+
 ## 📈 GitHub Statistics
 
 <div align="center">
