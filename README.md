@@ -186,7 +186,7 @@ An end-to-end Machine Learning web application that predicts Airbnb listing room
 
 **Project Goal:** Build an end-to-end Machine Learning application that transforms Airbnb listing data into room type predictions through an interactive web interface.
 
-**Live Application:** [Backend API](https://room-type-classification-model-2.onrender.com) · [API Documentation](https://room-type-classification-model-2.onrender.com/docs)
+**Live Application:** https://room-type-classification-model-3.onrender.com
 
 **GitHub Repository:** [Room-Type-Classification-Model](https://github.com/SujalAnvekar/Room-Type-Classification-Model)
 
